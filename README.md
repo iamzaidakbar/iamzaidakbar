@@ -1,14 +1,20 @@
-# Frontend projects
+# Zaid Akbar · Senior Frontend Engineer
+
+I build search interfaces and planning tools with **React and TypeScript**. Over the past **5+ years**, I’ve worked on enterprise search, transport scheduling and automotive software. I’m available immediately for senior frontend roles.
+
+[Portfolio](https://zaid-akbar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/zaidakbar/) · [400+ problems solved on LeetCode](https://leetcode.com/u/zaidakbar/)
 
 ## [Ticket Explorer](https://github.com/iamzaidakbar/data-explorer)
 
-A searchable table of 10,000 sample support tickets. To explore how the interface handles overlapping requests, choose **Always slow** in the simulated network menu, start a search and change a filter before the response arrives.
+**What happens when a slow search finishes after the next one?**
 
-The cache key includes the query and page. A late response stays with the search that requested it.
+[Open the demo](https://data-explorer-puce.vercel.app), choose **Always slow** in the network menu, start a search and change a filter. TanStack Query caches each response by query and page, so a late response can’t replace newer results. TanStack Virtual keeps roughly 20–40 rows in the DOM as you scroll through **10,000 sample tickets**.
 
 ## [Content Insights Platform](https://github.com/iamzaidakbar/content-insights-platform)
 
-A React dashboard for searching documents and incidents. The web app and Express API share TypeScript types, validation schemas and permission keys.
+**Which documents should a user see when they belong to several groups?**
+
+This **MERN** application combines a React dashboard, an Express.js API on Node.js, MongoDB and Elasticsearch. The dashboard and API share TypeScript types, Zod schemas and permission keys. The API enforces role-based access control for each organization and group.
 
 ## More to explore
 

@@ -4,6 +4,14 @@ I build search interfaces and planning tools with **React and TypeScript**. Over
 
 [Portfolio](https://zaid-akbar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/zaidakbar/) · [400+ problems solved on LeetCode](https://leetcode.com/u/zaidakbar/)
 
+## [MiniMart (BillingApp) · Restaurant POS and hotel billing](https://minimart-zaid.tweedyraven128.chatgpt.site)
+
+**How do you put a restaurant order on a hotel bill without counting the sale twice?**
+
+I built MiniMart with **React, TypeScript, Node.js, Express and MongoDB**. The register checks stock before a sale, supports split payments and generates PDF receipts. A meal charged to a room reduces stock immediately and counts toward collections when the guest checks out.
+
+[Try the live demo](https://minimart-zaid.tweedyraven128.chatgpt.site) with sample data and simulated payments. Load the sample order, choose **Checkout**, then split ₹250 between cash and UPI. Or charge it to **Room 101** and open **Rooms** to see the updated balance.
+
 ## [Ticket Explorer](https://github.com/iamzaidakbar/data-explorer)
 
 **What happens when a slow search finishes after the next one?**
